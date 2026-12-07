@@ -1,0 +1,43 @@
+Mano Maldita 0.21 - Campaña y guardado.
+Extrae el ZIP y abre index.html.
+Nueva partida: tres niveles, desbloqueados por victoria. El mapa es el mismo y la IA aumenta de dificultad.
+Durante una partida, Menu o Escape (primero cierra la construccion) permite pausar, guardar o exportar a JSON. Continuar recupera el ultimo guardado local; Cargar archivo permite importar un JSON. Guarda antes de salir. Un nuevo guardado sustituye el anterior. El almacenamiento local depende del navegador y la ubicacion del archivo; exporta para conservar una copia portable.
+WASD/flechas: camara; rueda: zoom; izquierdo: seleccionar/arrastrar; derecho: orden o arrastrar camara. Preparacion: cuatro minutos.
+
+Rendimiento: mapa estatico reutilizado, minimapa precalculado y renderizado solo durante la partida. Los guardados JSON de 0.19 siguen siendo compatibles.
+
+0.21: Marioneta obrera ilustrada con poses de madera, huesos y almas, piernas articuladas, martillo de construccion y retrato de seleccion.
+
+
+0.24: 3 variantes visuales por recurso, nuevos almacenes ilustrados e iconos. Costes, recoleccion y guardado sin cambios.
+
+0.25: recursos individuales en grupos naturales, 14 de cada tipo por jugador (100 unidades por elemento). Clic derecho sobre un arbol, huesos o cristal; el obrero entrega su carga y cambia al elemento cercano del mismo tipo cuando se agota. Los arboles dejan tocones, los demas restos. Guardados antiguos mantienen su distribucion; una nueva partida genera el paisaje nuevo.
+
+Version 0.26: mapa de 3200 x 2400, 126 recursos naturales y arboles con follaje verde, ocre y rojizo. Para la nueva distribucion inicia una partida nueva. Exporta tu guardado antes de cambiar de carpeta.
+
+0.27: peones 50 huesos; 5 depositos de huesos por bando (45 cada uno), 6 animales pasivos por bando (cazar con clic derecho), 6 vetas de esencia por bando, refineria y costes de esencia en tropas avanzadas. Inicia nueva partida para el nuevo equilibrio.
+
+0.28: dos ciervos (200 huesos) y dos jabalies (300) por lado; movimiento libre por su mitad del mapa, modelos esqueleticos articulados. Inicia nueva partida para cambiar la poblacion animal.
+
+0.32: poblacion inicial 5, tumbas de poblacion +5 (antiguo osario), IA construye tumbas, cadaveres articulados sin aplastar.
+
+0.33: tumbas de poblacion 50 madera; los cuatro almacenes de recursos 25 madera, sin coste en huesos.
+
+
+v0.35: nueve edificios ilustrados integrados en mapa, iconos y previsualizacion de construccion. Los costes y las funciones de v0.34 se mantienen.
+
+0.36: eliminados Altar de almas y Cripta Real. Reina y Rey se reclutan en el Cuartel de los Olvidados. Las almas se recolectan manualmente. Al cargar guardados antiguos se retiran los edificios eliminados y se devuelven sus costes y los de las unidades en cola.
+
+0.37: Torreta defensiva sustituye a la tumba defensiva. Dispara huesos visibles a unidades enemigas; 18 de dano al impacto, alcance 170, cadencia 1 s. La cripta conserva su ataque anterior.
+
+0.38: Teatro de Marionetas ilustrado. Abre demo.html o pulsa Prueba de la torreta en el menu para ver el motor real con enemigos de prueba. Repetir disparos reinicia la escena. La campana conserva los costes y las estadisticas.
+
+0.39: mapa simetrico de 3200 x 4000, 800 unidades mas de profundidad por lado. Recursos extra en los laterales y zona central tras cada base libre para construir. Huellas de obreros, tropas y fauna. Los guardados 3200 x 2400 se trasladan al nuevo mapa y reciben recursos en las franjas nuevas.
+
+0.40: criptas a 350 unidades de los extremos del mapa, bosques talables simetricos y recursos iniciales cercanos. Inicia una partida nueva para usar la nueva distribucion; los guardados conservan sus posiciones y recursos.
+
+0.41: bosques simetricos hasta el borde oeste, suelo de bosque extendido y arboles con corteza, musgo y follaje texturizados. Inicia una partida nueva para obtener la nueva distribucion.
+
+0.42: arboles con grano de textura, copas mas grandes y colision de tronco; rutas A* para rodear arboles y edificios. Al agotar la madera el tocon deja de bloquear el paso.
+
+0.43: mapa estatico precalculado, sprites WebP sin perdida, decodificacion de imagenes y precarga de variantes de recursos antes de iniciar. Sin cambios de balance, edificios ni guardados.
